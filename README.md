@@ -1,16 +1,27 @@
-## Hi there 👋
+# Greetings, I'm GentleStone28
 
-<!--
-**GentleStone28/GentleStone28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Terminal dweller. Software engineer.
 
-Here are some ideas to get you started:
+I'm a software engineer. Here for the commits.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Curious about
+
+- clean code
+- open source
+
+## Off the clock
+
+- ⚡ I learned Git before I learned HTML.
+
+## About me
+
+- ⚡ Into calligraphy and jazz
+- 💬 Ask me about self-hosting
+- 🎯 Interested in clean code and open source
+- 🔭 Currently building a game prototype
+
+## Spoken languages
+
+- Native Hindi, fluent French
+
+_Always happy to talk shop._
